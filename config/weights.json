@@ -1,0 +1,15 @@
+{
+  "weights": {"Q": 0.65, "E": 0.35},
+  "min_age_hours_for_E": 6,
+  "e_shrink_k": 10,
+  "boost_flags": ["oss", "playable"],
+  "boost_kinds": ["hardware"],
+  "boost_each": 1.10,
+  "boost_cap": 1.20,
+  "penalties": {"signup": 0.90, "wrapper": 0.75, "waitlist": 0.30, "dead": 0.20},
+  "underdog_gem_pct": 0.80,
+  "underdog_points_pct": 0.75,
+  "theme_min_items": 20,
+  "freeze_after_hours": 72,
+  "unsung_hours": 48
+}

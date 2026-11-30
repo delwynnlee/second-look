@@ -1,0 +1,19 @@
+[
+  {"id": "dev-tools", "label": "Developer tools"},
+  {"id": "ai-ml", "label": "AI and ML"},
+  {"id": "data", "label": "Data"},
+  {"id": "design", "label": "Design"},
+  {"id": "music-audio", "label": "Music and audio"},
+  {"id": "games", "label": "Games"},
+  {"id": "education", "label": "Education"},
+  {"id": "productivity", "label": "Productivity"},
+  {"id": "finance", "label": "Finance"},
+  {"id": "health-fitness", "label": "Health and fitness"},
+  {"id": "home-family", "label": "Home and family"},
+  {"id": "science", "label": "Science"},
+  {"id": "hardware-iot", "label": "Hardware and IoT"},
+  {"id": "security", "label": "Security"},
+  {"id": "writing-publishing", "label": "Writing and publishing"},
+  {"id": "social", "label": "Social"},
+  {"id": "maps-travel", "label": "Maps and travel"}
+]

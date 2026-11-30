@@ -1,0 +1,15 @@
+{
+  "_note": "window_days is 30 for M0. Set it to 180 for M1 (about 27k posts, roughly US$12 of classification at the prices below): ask the owner first.",
+  "window_days": 30,
+  "model": "claude-haiku-5-5",
+  "price_per_mtok": {"input": 0.10, "output": 0.50},
+  "max_run_usd": 1.00,
+  "classify_workers": 4,
+  "fetch_workers": 8,
+  "user_agent": "SecondLook/0.1 (+https://github.com/delwynnlee/second-look; personal Show HN reader)",
+  "page_text_chars": 4000,
+  "page_max_bytes": 1048576,
+  "page_timeout_s": 10,
+  "publish_max_gz_bytes": 1000000,
+  "publish_window_days": 180
+}

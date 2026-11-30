@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151413" media="(prefers-color-scheme: dark)">
+<title>Second Look: Show HN posts that deserved more attention</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>Second Look</h1>
+  <p class="sub">Show HN posts that deserved more attention</p>
+</header>
+
+<nav class="wrap tabs" aria-label="Views">
+  <button type="button" data-tab="unsung" aria-pressed="true">Today's unsung</button>
+  <button type="button" data-tab="playable" aria-pressed="false">Playable now</button>
+  <button type="button" data-tab="browse" aria-pressed="false">Browse</button>
+</nav>
+
+<main class="wrap">
+  <p id="intro" class="intro"></p>
+
+  <form id="filters" class="filters" hidden role="search" aria-label="Filter posts" onsubmit="return false">
+    <label class="sr" for="q">Search</label>
+    <input id="q" type="search" placeholder="Search titles, blurbs and themes" autocomplete="off" enterkeyhint="search">
+    <div class="grid">
+      <label>Kind <select id="kind"><option value="">Any kind</option></select></label>
+      <label>Domain <select id="domain"><option value="">Any domain</option></select></label>
+      <label>Theme <select id="theme"><option value="">Any theme</option></select></label>
+      <label>Sort <select id="sort"><option value="best">Best first</option><option value="new">Newest first</option></select></label>
+    </div>
+    <div class="chips" role="group" aria-label="Only show">
+      <button type="button" class="chip" data-flag="oss" aria-pressed="false">Open source</button>
+      <button type="button" class="chip" data-flag="playable" aria-pressed="false">Playable</button>
+      <button type="button" class="chip" data-flag="nosignup" aria-pressed="false">No sign-up</button>
+    </div>
+  </form>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <ul id="list" class="list"></ul>
+  <button type="button" id="more" class="more" hidden>Show more</button>
+</main>
+
+<footer class="wrap foot">
+  <p id="updated"></p>
+  <p>Blurbs and scores are written by Second Look, not by the projects. Follow the links to judge for yourself.</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

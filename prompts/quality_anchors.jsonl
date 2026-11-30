@@ -1,0 +1,10 @@
+{"level": 1, "summary": "A landing page for an AI writing assistant with a signup form and no demo. The text is generic and the screenshots are stock images.", "novelty": 1, "craft": 1, "substance": 1, "delight": 1}
+{"level": 1, "summary": "A todo list app written in a weekend with a broken mobile layout, no README and no way to export data.", "novelty": 1, "craft": 2, "substance": 2, "delight": 1}
+{"level": 2, "summary": "A wrapper around a chat API with a custom system prompt for drafting cover letters. Works, but it does what the underlying chat window already does.", "novelty": 1, "craft": 3, "substance": 2, "delight": 2}
+{"level": 2, "summary": "A markdown note app that is pleasant to use but is the fortieth one with the same features, and it has no sync.", "novelty": 2, "craft": 3, "substance": 2, "delight": 2}
+{"level": 3, "summary": "A CLI that renames photo files from their EXIF dates. Well documented and reliable, a small useful tool with no surprises.", "novelty": 2, "craft": 4, "substance": 4, "delight": 3}
+{"level": 3, "summary": "A browser game with one mechanic and ten levels. Fun for ten minutes, a little rough, no music.", "novelty": 3, "craft": 3, "substance": 3, "delight": 3}
+{"level": 4, "summary": "An open-source tool that turns a folder of recipes into a printable weekly meal plan and shopping list. New angle on a crowded space, tidy code, clear docs.", "novelty": 4, "craft": 4, "substance": 4, "delight": 4}
+{"level": 4, "summary": "A WebAssembly build of a classic drawing program that runs offline in the browser, with a careful port of the original tools.", "novelty": 4, "craft": 4, "substance": 4, "delight": 5}
+{"level": 5, "summary": "A new approach to syncing files between devices without a server, with a written explanation of the design, a working app and a test suite, built by a small team that answers every question.", "novelty": 5, "craft": 5, "substance": 5, "delight": 4}
+{"level": 5, "summary": "An open hardware e-ink calendar with full build instructions, a firmware repository that is still updated, and a browser tool to design the layout.", "novelty": 5, "craft": 5, "substance": 4, "delight": 5}
